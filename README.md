@@ -4,6 +4,13 @@ Este projeto demonstra o uso do **padrão de projeto Adapter** em Java, aplicado
 
 ## 📌 Estrutura
 
+
+  ***DIAGRAMA DE CLASSES***
+
+<img width="3127" height="1337" alt="603083524-bb060413-1d4f-457d-9a0b-d954b91fe841" src="https://github.com/user-attachments/assets/50093bef-254f-4981-af05-a217d4ec7950" />
+  
+
+
 - **Interface**
   - `IPagamento` → define os métodos comuns para qualquer forma de pagamento (`pagar` e `getValorPago`).
 
